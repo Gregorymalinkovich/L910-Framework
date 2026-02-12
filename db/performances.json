@@ -1,0 +1,34 @@
+{
+  "performances": [
+    {
+      "id": "p1739452801000",
+      "title": "Сказочный лес",
+      "duration": 120,
+      "isPremiere": true,
+      "date": "2026-03-15T18:00:00.000Z",
+      "artists": ["a1739452800000", "a1739452800001"],
+      "ticketsSold": 350,
+      "rating": 4.8
+    },
+    {
+      "id": "p1739452801001",
+      "title": "Вечерняя феерия",
+      "duration": 90,
+      "isPremiere": false,
+      "date": "2026-03-16T19:00:00.000Z",
+      "artists": ["a1739452800001"],
+      "ticketsSold": 280,
+      "rating": 4.5
+    },
+    {
+      "id": "p1739452801002",
+      "title": "Дикое шоу",
+      "duration": 110,
+      "isPremiere": false,
+      "date": "2026-03-17T18:30:00.000Z",
+      "artists": ["a1739452800002"],
+      "ticketsSold": 200,
+      "rating": 4.2
+    }
+  ]
+}
